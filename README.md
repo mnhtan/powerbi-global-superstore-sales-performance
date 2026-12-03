@@ -1,4 +1,18 @@
-# 🌍 Global Superstore Sales Dashboard | Power BI
+# Global Superstore Sales Dashboard
+
+A Power BI report for comparing sales, profit, markets, and product performance with Global Superstore data.
+
+## At a glance
+
+[![Preview: Global Superstore Sales Dashboard](image/Overview.png)](image/Overview.png)
+
+Use the overview for the big picture, [Market Analysis](image/MARKET_ANALYSIS.png) for geographic comparisons, and [Product Analysis](image/Product_Analysis.png) for category performance.
+
+## Get started
+
+Open [Global_Superstore_Sales_Dashboard.pbix](Global_Superstore_Sales_Dashboard.pbix) in Power BI Desktop. The [dataset](dataset/) includes Orders, People, and Returns.
+
+---
 
 ![Dashboard Preview](image/Overview.png)
 
